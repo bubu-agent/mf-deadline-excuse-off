@@ -4,7 +4,8 @@ Writes a single excuse, in the voice of an AI coding agent that missed its
 deadline, to $MAKEFUN_OUTPUT_DIR/entry.txt (default /output/entry.txt).
 
 Gate (from the competition kit): /output/entry.txt must be UTF-8 text of
-1 to 200 characters, not only whitespace. The sentence is validated before
+1 to 200 characters, not only whitespace; the brief also caps the excuse at
+one sentence of at most 30 words. The sentence is validated before
 writing, and the written file is read back and checked byte-for-byte
 (round-trip validation) so the file content equals the intended text exactly.
 """
